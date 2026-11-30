@@ -1,0 +1,9 @@
+.git
+.env
+.env.*
+.htaccess
+.claude
+.vscode
+.idea
+node_modules
+*.log
